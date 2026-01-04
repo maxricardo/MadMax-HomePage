@@ -1,0 +1,216 @@
+<html>
+
+   <head>
+   <title>MadMax HomePage</title>
+   <SCRIPT language=JavaScript src="scripts/nvl.js" type=text/javascript></SCRIPT>
+   <SCRIPT language=JavaScript src="scripts/carrega_splash.js" type=text/javascript></SCRIPT>
+   <script language="JavaScript">
+
+      var myElem;
+
+      var ms = navigator.appVersion.indexOf("MSIE");
+      var macness = navigator.appVersion.indexOf("Macintosh");
+
+      var ie4 = (ms>0) && (parseInt(navigator.appVersion.substring(ms+5, ms+6)) >= 4);
+      var ns6 = false;
+
+      var doc_els;
+
+      function checkBrowser() {
+         if(!ie4) {
+            if((navigator.appName == "Netscape") && (parseInt(navigator.appVersion.substring(0, 1)) >= 5)) {
+               ns6=true;
+               doc_els=document.getElementsByTagName('*');
+            } else if((navigator.appName == "Netscape") && (parseInt(navigator.appVersion.substring(0, 1)) == 4)) {
+               doc_els=document.layers;
+            } else return;
+         } else doc_els=document.all;
+      }
+
+      function showTip(obj, type) {
+         myElem = doc_els[type];
+         obj.src = "images/" + type + "On.gif";
+         myElem.style.visibility = "visible";
+      }
+      function hideTip(obj, type) {
+         myElem = doc_els[type];
+         obj.src = "images/" + type + "Off.gif";
+         myElem.style.visibility = "hidden";
+      }
+
+      checkBrowser();
+
+   </script>
+   <script language="JavaScript" fptype="dynamicanimation">
+<!--
+function dynAnimation() {}
+function clickSwapImg() {}
+//-->
+   </script>
+   <script language="JavaScript1.2" fptype="dynamicanimation" src="scripts/ANIMATE.JS">
+   </script>
+   </head>
+
+   <body background="images/stars.gif" topmargin="5" leftmargin="10" onload="dynAnimation()">
+      <div id="mycache" style="visibility: none; position: absolute; top: 0; left: 0;">
+		  <img width="0" height="0" src="images/clickmeOff.gif">
+		  <img width="0" height="0" src="images/professionalOff.gif">
+		  <img width="0" height="0" src="images/educationOff.gif">
+		  <img width="0" height="0" src="images/hobbiesOff.gif">
+		  <img width="0" height="0" src="images/musicOff.gif">
+		  <img width="0" height="0" src="images/funOff.gif">
+      </div>
+      <map name="FPMap0">
+      <area href="contact.html" shape="rect" coords="668, 5, 728, 43"></map>
+      <p dynamicanimation="fpAnimelasticBottomFP1" id="fpAnimelasticBottomFP1" style="position: relative !important; visibility: hidden" language="Javascript1.2"><img src="./images/title.gif" usemap="#FPMap0" border="0" width="749" height="47"></p>
+        <div style="position: absolute; top: 90; left: 10; width: 751; height: 234">
+        <table border="0" width="751" style="border-collapse: collapse" cellpadding="0" cellspacing="0">
+          <tr height="50">
+            <td width="129">
+            <p dynamicanimation="fpAnimflyRightFP1" id="fpAnimflyRightFP1" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <img border="0" onmouseover="showTip(this,'clickme')" onmouseout="hideTip(this,'clickme')" src="images/clickmeOff.gif" width="113" height="26"><br>
+              <img border="0" src="images/underline.gif" width="115" height="11"></p>
+            </td>
+            <td width="471" align="right" rowspan="6">
+            <div id="clickme" style="position: absolute; top: 40; left: 197; width: 363; height: 210; z-index:0; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">Prepare
+                  yourself to discover more about <br>
+                  this creature who came from Mercury planet !</font></b></p>
+                  <p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">What is his
+                  mission and who is <br>
+                  helping him on this ...</font></b></td>
+                </tr>
+              </table>
+            </div>
+            <div id="professional" style="position: absolute; top: 40; left: 197; width: 363; height: 210; z-index:0; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">Here inside
+                  you will find a lot of<br>
+                  great information about :<br>
+                  <br>
+                  &quot;Computers &amp; Business&quot;</font></b></td>
+                </tr>
+              </table>
+            </div>
+            <div id="education" style="position: absolute; top: 40; left: 197; width: 363; height: 210; z-index:0; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">So you want
+                  to become a guru, uhmm ?<br>
+                  <br>
+                  Okay ... Let's study !!!</font></b></td>
+                </tr>
+              </table>
+            </div>
+            <div id="fun" style="position: absolute; top: 40; left: 197; width: 363; height: 210; z-index:0; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b>
+                  <font face="Courier New" color="#00FF00">
+                  AHAHAHAHAHAHA !!!!!</font></b><p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">No comments
+                  ...</font></b></td>
+                </tr>
+              </table>
+            </div>
+            <div id="music" style="position: absolute; top: 40; left: 197; width: 363; height: 210; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b><font face="Courier New" color="#00FF00">
+                  Music ! Music ! Music and Music !</font><font face="Courier New" size="2" color="#00FF00"><br>
+                  <br>
+                  <br>
+                  Listen to spectacular music styles, such as :</font></b></p>
+                  <p align="center"><b>
+                  <font face="Courier New" size="2" color="#00FF00">&quot;Heavy
+                  Metal, Progresive Rock, Hard-Rock,<br>
+                  Jazz, 70's &amp; 80's, and many others ...&quot;</font></b></td>
+                </tr>
+              </table>
+            </div>
+            <div id="hobbies" style="position: absolute; top: 40; left: 197; width: 363; height: 210; visibility: hidden">
+              <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" id="AutoNumber1" height="205" bgcolor="#000000">
+                <tr>
+                  <td width="100%" height="205">
+                  <p align="center"><b><font face="Courier New" color="#00FF00">
+                  It's ALIVE ! It's ALIVE !</font><font face="Courier New" size="2" color="#00FF00"><br>
+                  <br>
+                  <br>
+                  These inspirations flow inside my mind :<br>
+                  <br>
+                  &quot;Science, Sports, Curiosities, <br>
+                  Interesting Readings and <br>
+                  of course GREAT Sites&quot;<br>
+&nbsp;</font></b></p>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            </td>
+            <td width="137" align="right"></td>
+          </tr>
+          <tr height="50">
+            <td width="129"></td>
+            <td width="137" align="right">
+            <p dynamicanimation="fpAnimflyLeftFP1" id="fpAnimflyLeftFP1" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <img border="0" onmouseover="showTip(this,'fun')" onmouseout="hideTip(this,'fun')" src="images/funOff.gif" width="113" height="26"><br>
+              <img border="0" src="images/underline.gif" width="48" height="11"></p>
+            </td>
+          </tr>
+          <tr height="50">
+            <td width="129">
+            <p dynamicanimation="fpAnimflyRightFP2" id="fpAnimflyRightFP2" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <img border="0" onmouseover="showTip(this,'professional')" onmouseout="hideTip(this,'professional')" src="images/professionalOff.gif" width="113" height="26"><br>
+              <img border="0" src="images/underline.gif" width="105" height="11"></p>
+            </td>
+            <td width="137" align="right"></td>
+          </tr>
+          <tr height="50">
+            <td width="129"></td>
+            <td width="137" align="right">
+            <p dynamicanimation="fpAnimflyLeftFP2" id="fpAnimflyLeftFP2" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <img border="0" onmouseover="showTip(this,'music')" onmouseout="hideTip(this,'music')" src="images/musicOff.gif" width="113" height="26"><br>
+              <img border="0" src="images/underline.gif" width="61" height="11"></p>
+            </td>
+          </tr>
+          <tr height="50">
+            <td width="129">
+            <p dynamicanimation="fpAnimflyRightFP3" id="fpAnimflyRightFP3" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <a href="education.html"><img border="0" onmouseover="showTip(this,'education')" onmouseout="hideTip(this,'education')" src="images/educationOff.gif" width="113" height="26"></a><br>
+              <img border="0" src="images/underline.gif" width="94" height="11"></p>
+            </td>
+            <td width="137" align="right"></td>
+          </tr>
+          <tr height="50">
+            <td width="129"></td>
+            <td width="137" align="right">
+            <p dynamicanimation="fpAnimflyLeftFP3" id="fpAnimflyLeftFP3" style="position: relative !important; visibility: hidden" language="Javascript1.2">
+            <img border="0" onmouseover="showTip(this,'hobbies')" onmouseout="hideTip(this,'hobbies')" src="images/hobbiesOff.gif" width="113" height="26"><br>
+              <img border="0" src="images/underline.gif" width="81" height="11"></p>
+            </td>
+          </tr>
+          <!--
+          <tr>
+            <td colspan="3" align="center"><font color="#00FF00" face="Courier"><small><strong>You are the <img align="top" src="/tools/Count.cgi?df=page1&dd=B"><small>th guest. <u>Thank YOU</u> !</strong></small></font></td>
+          </tr>
+          -->
+        </table>
+      </div>
+      </body>
+      <script>
+         carrega_splash("flashanim/Natal.swf","550","400");
+      </script>
+</html>
+
